@@ -2,7 +2,7 @@ name: Avalanche bulletin to LeukerbaDB
 
 'on':
   schedule:
-    - cron: '0 7,8,17 * * *'
+    - cron: '7 7,8,17 * * *'
       timezone: Europe/Zurich
   workflow_dispatch:
 
